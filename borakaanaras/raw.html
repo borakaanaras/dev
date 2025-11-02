@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>borakaanaras</title>
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="./favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="./favicon_io/site.webmanifest">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="./fonts-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  
+  <body class="bg-black pt-16">
+
+    <!-- ✅ Navbar -->
+    <nav class="w-full bg-black border-b border-sky-500 fixed top-0 left-0 right-0 z-50 ">
+    <div class="container flex items-center justify-between mx-auto text-sky-500 pb-3 pt-3 border-sky-500 w-full">
+        <div class="flex flex-row items-center">
+  <a href="./index.html" class="mr-4 flex items-center cursor-pointer py-1.5 text-base text-sky-500 font-semibold text-md">
+    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" 
+         class="bi bi-code-slash mr-2" viewBox="0 0 16 16">
+      <path d="M10.478 1.647a.5.5 0 1 0-.956-.294l-4 13a.5.5 0 0 0 .956.294zM4.854 4.146a.5.5 0 0 1 0 .708L1.707 8l3.147 3.146a.5.5 0 0 1-.708.708l-3.5-3.5a.5.5 0 0 1 0-.708l3.5-3.5a.5.5 0 0 1 .708 0m6.292 0a.5.5 0 0 0 0 .708L14.293 8l-3.147 3.146a.5.5 0 0 0 .708.708l3.5-3.5a.5.5 0 0 0 0-.708l-3.5-3.5a.5.5 0 0 0-.708 0"/>
+    </svg>
+    borakaanaras
+  </a>
+</div>
+
+    <div id="mobile-menu" class="hidden lg:block">
+      <ul class="flex flex-col gap-2 mt-2 mb-4 lg:mb-0 lg:mt-0 lg:flex-row lg:items-center lg:gap-6">
+        <li class="flex items-center p-1 text-md gap-x-2 text-sky-500 ">
+          <a href="#" class="flex items-center">Hakkımda</a>
+        </li>
+        <li class="flex items-center p-1 text-md gap-x-2 text-sky-500">
+          <a href="./projects.html" class="flex items-center">Projeler</a>
+        </li>
+        <li class="flex items-center p-1 text-md gap-x-2 text-sky-500">
+          <a href="#" class="flex items-center">Blog</a>
+        </li>
+        <li class="flex items-center p-1 text-md gap-x-2 text-sky-500">
+          <a href="./contact.html" class="flex items-center">İletişim</a>
+        </li>
+      </ul>
+    </div>
+    <button
+      id="hamburger-btn"
+      class="relative ml-auto h-6 max-h-[40px] w-6 max-w-[40px] select-none rounded-lg text-center align-middle text-xs font-medium uppercase text-inherit transition-all hover:bg-transparent focus:bg-transparent active:bg-transparent disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none lg:hidden"
+      type="button">
+      <span class="absolute transform -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </span>
+    </button>
+  </div>
+</nav>
+
+    <!-- ✅ Sayfa İçeriği - Buraya içeriğinizi ekleyin -->
+    <main class="text-white mt-32 px-6 max-w-6xl mx-auto">
+      
+      
+    </main>
+
+    <!-- ✅ Footer -->
+    <footer class="flex flex-row flex-wrap items-center justify-center w-full py-6 text-center border-t gap-y-6 gap-x-12 border-slate-500 md:justify-between">
+        <p class="block text-slate-800 font-semibold text-sm">
+            Bora Kaan Aras
+        </p>
+        <ul class="flex flex-wrap items-center gap-y-2 gap-x-8">
+          <li>
+            <a href="../aboutme.html" class="text-slate-700 hover:text-slate-500 focus:text-slate-500 text-sm">
+              Hakkımda
+            </a>
+          </li>
+          <li>
+            <a href="../projects.html" class="text-slate-700 hover:text-slate-500 focus:text-slate-500 text-sm">
+              Projeler
+            </a>
+          </li>
+          <li>
+            <a href="../raw.html" class="text-slate-700 hover:text-slate-500 focus:text-slate-500 text-sm">
+              Blog
+            </a>
+          </li>
+          <li>
+            <a href="../contact.html" class="text-slate-700 hover:text-slate-500 focus:text-slate-500 text-sm">
+              İletişim
+            </a>
+          </li>
+        </ul>
+      </footer> 
+
+    <!-- Hamburger Menü JavaScript -->
+    <script>
+      // Hamburger menü toggle
+      document.addEventListener('DOMContentLoaded', function() {
+        const hamburgerBtn = document.getElementById('hamburger-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navContainer = hamburgerBtn ? hamburgerBtn.closest('.container') : null;
+        
+        if (hamburgerBtn && mobileMenu && navContainer) {
+          // Nav container'ı relative yap
+          navContainer.classList.add('relative');
+          
+          hamburgerBtn.addEventListener('click', function() {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            
+            if (isHidden) {
+              // Menüyü göster
+              mobileMenu.classList.remove('hidden');
+              mobileMenu.classList.add('absolute', 'top-full', 'left-0', 'right-0', 'bg-black', 'border-b', 'border-sky-500', 'p-4', 'z-40', 'w-full');
+              mobileMenu.classList.remove('lg:block');
+            } else {
+              // Menüyü gizle
+              mobileMenu.classList.add('hidden');
+              mobileMenu.classList.remove('absolute', 'top-full', 'left-0', 'right-0', 'bg-black', 'border-b', 'border-sky-500', 'p-4', 'z-40', 'w-full');
+              mobileMenu.classList.add('lg:block');
+            }
+          });
+        }
+      });
+    </script>
+
+  </body>
+</html>
+

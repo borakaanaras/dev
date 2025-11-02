@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hakkımda | borakaanaras</title>
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="../favicon_io/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon_io/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon_io/favicon-16x16.png">
+<link rel="manifest" href="../favicon_io/site.webmanifest">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="./fonts-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  
+  <body class="bg-black pt-16">
+
+    <!-- ✅ Navbar -->
+    <nav class="w-full bg-black border-b border-sky-500 fixed top-0 left-0 right-0 z-50 ">
+    <div class="container flex items-center justify-between mx-auto text-sky-500 pb-3 pt-3 border-sky-500 w-full">
+        <div class="flex flex-row items-center">
+  <a href="./index.html" class="mr-4 flex items-center cursor-pointer py-1.5 text-base text-sky-500 font-semibold text-md">
+    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" 
+         class="bi bi-code-slash mr-2" viewBox="0 0 16 16">
+      <path d="M10.478 1.647a.5.5 0 1 0-.956-.294l-4 13a.5.5 0 0 0 .956.294zM4.854 4.146a.5.5 0 0 1 0 .708L1.707 8l3.147 3.146a.5.5 0 0 1-.708.708l-3.5-3.5a.5.5 0 0 1 0-.708l3.5-3.5a.5.5 0 0 1 .708 0m6.292 0a.5.5 0 0 0 0 .708L14.293 8l-3.147 3.146a.5.5 0 0 0 .708.708l3.5-3.5a.5.5 0 0 0 0-.708l-3.5-3.5a.5.5 0 0 0-.708 0"/>
+    </svg>
+    borakaanaras
+  </a>
+</div>
+
+    <div id="mobile-menu" class="hidden lg:block">
+      <ul class="flex flex-col gap-2 mt-2 mb-4 lg:mb-0 lg:mt-0 lg:flex-row lg:items-center lg:gap-6">
+        <li class="flex items-center p-1 text-md gap-x-2 text-sky-500 ">
+          <a href="./aboutme.html" class="flex items-center">Hakkımda</a>
+        </li>
+        <li class="flex items-center p-1 text-md gap-x-2 text-sky-500">
+          <a href="./projects.html" class="flex items-center">Projeler</a>
+        </li>
+        <li class="flex items-center p-1 text-md gap-x-2 text-sky-500">
+          <a href="./raw.html" class="flex items-center">Blog</a>
+        </li>
+        <li class="flex items-center p-1 text-md gap-x-2 text-sky-500">
+          <a href="./contact.html" class="flex items-center">İletişim</a>
+        </li>
+      </ul>
+    </div>
+    <button
+      id="hamburger-btn"
+      class="relative ml-auto h-6 max-h-[40px] w-6 max-w-[40px] select-none rounded-lg text-center align-middle text-xs font-medium uppercase text-inherit transition-all hover:bg-transparent focus:bg-transparent active:bg-transparent disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none lg:hidden"
+      type="button">
+      <span class="absolute transform -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </span>
+    </button>
+  </div>
+</nav>
+
+    <!-- ayfa İçeriği -->
+    <main class="text-white mt-20 px-6 max-w-7xl mx-auto">
+      
+      
+      <div class="text-center mb-16 mt-12 hidden ">
+        <div class="flex items-center justify-center gap-3 mb-4">
+          <i class="fas fa-user text-sky-400 text-3xl"></i>
+          <h1 class="text-4xl md:text-5xl font-bold text-sky-400">Hakkımda</h1>
+        </div>
+        <p class="text-gray-400 text-lg md:text-xl">
+          Frontend geliştirici olarak modern web teknolojileri ile çalışıyorum
+        </p>
+      </div>
+
+      <!-- Two Column Layout -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 mb-20">
+        
+        <!-- Left Column - Text Content -->
+        <div class="lg:col-span-7 space-y-6">
+          <div>
+            <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold text-sky-400 mb-2">
+              Bora Kaan Aras
+            </h2>
+            <p class="text-xl md:text-2xl text-gray-300 mb-8">
+             Frontend Developer
+            </p>
+          </div>
+
+          <div class="space-y-4 text-gray-300 text-base md:text-lg ">
+            <p>
+              Ben Bora, <span class="text-sky-400 font-semibold">Akıllı Sistemler Mühendisliği</span> yüksek lisans öğrencisiyim.
+              Kullanıcı deneyimi, yaratıcılık ve işlevselliği ön plana alarak yenilikçi projeler geliştirmeye çalışıyor; öğrenmeye olan merakımla kendimi sürekli geliştirmeye devam ediyorum.
+            </p>
+            <p>
+              <span class="text-sky-400 font-semibold">Frontend ve UI/UX tasarımı</span> alanlarındaki deneyimlerim, web ve mobil projelere hem teknik hem de estetik bir bakış kazandırmamı sağlıyor.
+              Bu sayede kullanıcı odaklı, etkileyici arayüzler geliştiriyor ve işimi tutkuyla sürdürüyorum.
+            </p>
+            <p>
+              Ayrıca, kurucusu olduğum <span class="text-sky-400 font-semibold">Duck&Puff</span> isimli giyim markasıyla e-ticaret alanında aktif olarak ürün tasarımı, üretim ve satış süreçlerini yönetiyorum.
+              Bu deneyim, yazılımın yanı sıra  <span class="text-sky-400 font-semibold">pazarlama ve marka yönetimi </span> konularında da değerli bir perspektif kazanmamı sağladı.
+            </p>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="flex flex-col sm:flex-row gap-4 pt-4">
+            <a href="./contact.html" class="inline-flex items-center justify-center gap-2 bg-sky-400 hover:bg-sky-500 text-white font-semibold px-6 py-3 rounded-lg transition-colors duration-200">
+              <i class="fas fa-envelope"></i>
+              İletişime Geç
+            </a>
+            <a href="./projects.html" class="inline-flex items-center justify-center gap-2 bg-transparent border-2 border-sky-400 text-sky-400 hover:bg-sky-400 hover:text-black font-semibold px-6 py-3 rounded-lg transition-colors duration-200">
+              <i class="fas fa-folder"></i>
+              Projeler
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column - Image Frame -->
+        <div class="lg:col-span-5">
+          <div class="overflow-hidden  shadow-xl">
+            
+
+            <div class="relative aspect-[4/3] overflow-hidden">
+              <img 
+                src="./images/bora.jpeg.png" 
+                alt="Bora Kaan Aras" 
+                class="w-full h-full object-cover object-center"
+              />
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Skills Section -->
+      <section class="mb-20 mt-32 -mx-6 px-6">
+        <div class="text-center mb-12 max-w-7xl mx-auto">
+          
+          <h2 class="text-2xl md:text-3xl lg:text-4xl font-semibold text-white mb-4">
+            Yetenekler, Araçlar ve Teknolojiler
+          </h2>
+        </div>
+
+        <!-- Skills Grid - Full Width Container -->
+        <div class="w-full bg-black rounded-lg p-4 md:p-6 lg:p-8">
+          <div class="flex flex-wrap    justify-center items-start gap-8 md:gap-10 lg:gap-12 max-w-7xl mx-auto">
+          
+          <!-- JavaScript -->
+          <div class="flex flex-col items-center justify-center group w-[calc(50%-1rem)] sm:w-auto">
+            <div class="w-20 h-20 md:w-24 md:h-24 lg:w-28 lg:h-28 mb-3 flex items-center justify-center rounded-lg bg-black p-4 transition-transform duration-300 group-hover:scale-110">
+              <img src="./images/Logos/javascript-original.png" alt="JavaScript" class="w-full h-full object-contain rounded-lg">
+            </div>
+            <p class="text-white text-sm md:text-base text-center">Javascript</p>
+          </div>
+
+          <!-- TypeScript -->
+          <div class="flex flex-col items-center justify-center group w-[calc(50%-1rem)] sm:w-auto">
+            <div class="w-20 h-20 md:w-24 md:h-24 lg:w-28 lg:h-28 mb-3 flex items-center justify-center rounded-lg bg-black p-4 transition-transform duration-300 group-hover:scale-110">
+              <img src="./images/Logos/typescript.png" alt="TypeScript" class="w-full h-full object-contain rounded-lg">
+            </div>
+            <p class="text-white text-sm md:text-base text-center">Typescript</p>
+          </div>
+
+          <!-- React -->
+          <div class="flex flex-col items-center justify-center group w-[calc(50%-1rem)] sm:w-auto">
+            <div class="w-20 h-20 md:w-24 md:h-24 lg:w-28 lg:h-28 mb-3 flex items-center justify-center rounded-lg bg-black p-4 transition-transform duration-300 group-hover:scale-110">
+              <img src="./images/Logos/react.png" alt="React" class="w-full h-full object-contain">
+            </div>
+            <p class="text-white text-sm md:text-base text-center">React</p>
+          </div>
+
+          <!-- Node.js -->
+          <div class="flex flex-col items-center justify-center group w-[calc(50%-1rem)] sm:w-auto">
+            <div class="w-20 h-20 md:w-24 md:h-24 lg:w-28 lg:h-28 mb-3 flex items-center justify-center rounded-lg bg-black p-4 transition-transform duration-300 group-hover:scale-110">
+              <img src="./images/Logos/nodejs.png" alt="Node.js" class="w-full h-full object-contain">
+            </div>
+            <p class="text-white text-sm md:text-base text-center">Node.js</p>
+          </div>
+
+          <!-- Tailwind CSS -->
+          <div class="flex flex-col items-center justify-center group w-[calc(50%-1rem)] sm:w-auto">
+                    <div class="w-20 h-20 md:w-24 md:h-24 lg:w-28 lg:h-28 mb-3 flex items-center justify-center rounded-lg bg-black p-4 transition-transform duration-300 group-hover:scale-110">
+              <img src="./images/Logos/tailwindcss-plain.png" alt="Tailwind CSS" class="w-full h-full object-contain">
+            </div>
+            <p class="text-white text-sm md:text-base text-center">Tailwindcss</p>
+          </div>
+
+          <!-- Figma -->
+          <div class="flex flex-col items-center justify-center group w-[calc(50%-1rem)] sm:w-auto">
+            <div class="w-20 h-20 md:w-24 md:h-24 lg:w-28 lg:h-28 mb-3 flex items-center justify-center rounded-lg bg-black p-4 transition-transform duration-300 group-hover:scale-110">
+              <img src="./images/Logos/figma-original.png" alt="Figma" class="w-full h-full object-contain">
+            </div>
+            <p class="text-white text-sm md:text-base text-center">Figma</p>
+          </div>
+
+          <!-- Git -->
+          <div class="flex flex-col items-center justify-center group w-[calc(50%-1rem)] sm:w-auto">
+            <div class="w-20 h-20 md:w-24 md:h-24 lg:w-28 lg:h-28 mb-3 flex items-center justify-center rounded-lg bg-black p-4 transition-transform duration-300 group-hover:scale-110">
+              <img src="./images/Logos/git-plain.png" alt="Git" class="w-full h-full object-contain">
+            </div>
+            <p class="text-white text-sm md:text-base text-center">Git</p>
+          </div>
+
+          <!-- Firebase -->
+          <div class="flex flex-col items-center justify-center group w-[calc(50%-1rem)] sm:w-auto">
+            <div class="w-20 h-20 md:w-24 md:h-24 lg:w-28 lg:h-28 mb-3 flex items-center justify-center rounded-lg bg-black p-4 transition-transform duration-300 group-hover:scale-110">
+              <img src="./images/Logos/firebase.png" alt="Firebase" class="w-full h-full object-contain">
+            </div>
+            <p class="text-white text-sm md:text-base text-center">Firebase</p>
+          </div>
+          
+          <!-- Bootstrap -->
+          <div class="flex flex-col items-center justify-center group w-[calc(50%-1rem)] sm:w-auto">
+            <div class="w-20 h-20 md:w-24 md:h-24 lg:w-28 lg:h-28 mb-3 flex items-center justify-center rounded-lg bg-black p-4 transition-transform duration-300 group-hover:scale-110">
+              <img src="./images/Logos/bootstrap.png" alt="Bootstrap" class="w-full h-full object-contain">
+            </div>
+            <p class="text-white text-sm md:text-base text-center">Bootstrap</p>
+          </div>
+
+          <!-- Photoshop -->
+          <div class="flex flex-col items-center justify-center group w-[calc(50%-1rem)] sm:w-auto">
+            <div class="w-20 h-20 md:w-24 md:h-24 lg:w-28 lg:h-28 mb-3 flex items-center justify-center rounded-lg bg-black p-4 transition-transform duration-300 group-hover:scale-110">
+              <img src="./images/Logos/Photoshop.png" alt="Photoshop" class="w-full h-full object-contain">
+            </div>
+            <p class="text-white text-sm md:text-base text-center">Photoshop</p>
+          </div>
+
+          <!-- Illustrator -->
+          <div class="flex flex-col items-center justify-center group w-[calc(50%-1rem)] sm:w-auto">
+            <div class="w-20 h-20 md:w-24 md:h-24 lg:w-28 lg:h-28 mb-3 flex items-center justify-center rounded-lg bg-black p-4 transition-transform duration-300 group-hover:scale-110">
+              <img src="./images/Logos/illustrator.png" alt="Illustrator" class="w-full h-full object-contain">
+            </div>
+            <p class="text-white text-sm md:text-base text-center">Illustrator</p>
+          </div>
+
+          </div>
+        </div>
+      </section>
+      
+    </main>
+
+    <!-- ✅ Footer -->
+    <footer class="flex flex-row flex-wrap items-center justify-center w-full py-6 text-center border-t gap-y-6 gap-x-12 border-slate-500 md:justify-between">
+  <p class="block text-slate-800 font-semibold text-sm">
+      Bora Kaan Aras
+  </p>
+  <ul class="flex flex-wrap items-center gap-y-2 gap-x-8">
+    <li>
+      <a href="../aboutme.html" class="text-slate-700 hover:text-slate-500 focus:text-slate-500 text-sm">
+        Hakkımda
+      </a>
+    </li>
+    <li>
+      <a href="../projects.html" class="text-slate-700 hover:text-slate-500 focus:text-slate-500 text-sm">
+        Projeler
+      </a>
+    </li>
+    <li>
+      <a href="../raw.html" class="text-slate-700 hover:text-slate-500 focus:text-slate-500 text-sm">
+        Blog
+      </a>
+    </li>
+    <li>
+      <a href="../contact.html" class="text-slate-700 hover:text-slate-500 focus:text-slate-500 text-sm">
+        İletişim
+      </a>
+    </li>
+  </ul>
+</footer> 
+
+    <!-- Hamburger Menü JavaScript -->
+    <script>
+      // Hamburger menü toggle
+      document.addEventListener('DOMContentLoaded', function() {
+        const hamburgerBtn = document.getElementById('hamburger-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navContainer = hamburgerBtn ? hamburgerBtn.closest('.container') : null;
+        
+        if (hamburgerBtn && mobileMenu && navContainer) {
+          // Nav container'ı relative yap
+          navContainer.classList.add('relative');
+          
+          hamburgerBtn.addEventListener('click', function() {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            
+            if (isHidden) {
+              // Menüyü göster
+              mobileMenu.classList.remove('hidden');
+              mobileMenu.classList.add('absolute', 'top-full', 'left-0', 'right-0', 'bg-black', 'border-b', 'border-sky-500', 'p-4', 'z-40', 'w-full');
+              mobileMenu.classList.remove('lg:block');
+            } else {
+              // Menüyü gizle
+              mobileMenu.classList.add('hidden');
+              mobileMenu.classList.remove('absolute', 'top-full', 'left-0', 'right-0', 'bg-black', 'border-b', 'border-sky-500', 'p-4', 'z-40', 'w-full');
+              mobileMenu.classList.add('lg:block');
+            }
+          });
+        }
+      });
+    </script>
+
+  </body>
+</html>
+

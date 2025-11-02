@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>İletişim | borakaanaras</title>
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="../favicon_io/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon_io/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon_io/favicon-16x16.png">
+<link rel="manifest" href="../favicon_io/site.webmanifest">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="./fonts-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+
+  <body class="bg-black pt-16">
+
+    <!-- ✅ Navbar -->
+    <nav class="w-full bg-black border-b border-sky-500 fixed top-0 left-0 right-0 z-50 ">
+    <div class="container flex items-center justify-between mx-auto text-sky-500 pb-3 pt-3 border-sky-500 w-full">
+        <div class="flex flex-row items-center">
+  <a href="./index.html" class="mr-4 flex items-center cursor-pointer py-1.5 text-base text-sky-500 font-semibold text-md">
+    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" 
+         class="bi bi-code-slash mr-2" viewBox="0 0 16 16">
+      <path d="M10.478 1.647a.5.5 0 1 0-.956-.294l-4 13a.5.5 0 0 0 .956.294zM4.854 4.146a.5.5 0 0 1 0 .708L1.707 8l3.147 3.146a.5.5 0 0 1-.708.708l-3.5-3.5a.5.5 0 0 1 0-.708l3.5-3.5a.5.5 0 0 1 .708 0m6.292 0a.5.5 0 0 0 0 .708L14.293 8l-3.147 3.146a.5.5 0 0 0 .708.708l3.5-3.5a.5.5 0 0 0 0-.708l-3.5-3.5a.5.5 0 0 0-.708 0"/>
+    </svg>
+    borakaanaras
+  </a>
+</div>
+
+    <div id="mobile-menu" class="hidden lg:block">
+      <ul class="flex flex-col gap-2 mt-2 mb-4 lg:mb-0 lg:mt-0 lg:flex-row lg:items-center lg:gap-6">
+        <li class="flex items-center p-1 text-md gap-x-2 text-sky-500 ">
+          <a href="./aboutme.html" class="flex items-center">Hakkımda</a>
+        </li>
+        <li class="flex items-center p-1 text-md gap-x-2 text-sky-500">
+          <a href="./projects.html" class="flex items-center">Projeler</a>
+        </li>
+        <li class="flex items-center p-1 text-md gap-x-2 text-sky-500">
+          <a href="#" class="flex items-center">Blog</a>
+        </li>
+        <li class="flex items-center p-1 text-md gap-x-2 text-sky-500">
+          <a href="./contact.html" class="flex items-center">İletişim</a>
+        </li>
+      </ul>
+    </div>
+    <button
+      id="hamburger-btn"
+      class="relative ml-auto h-6 max-h-[40px] w-6 max-w-[40px] select-none rounded-lg text-center align-middle text-xs font-medium uppercase text-inherit transition-all hover:bg-transparent focus:bg-transparent active:bg-transparent disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none lg:hidden"
+      type="button">
+      <span class="absolute transform -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </span>
+    </button>
+  </div>
+</nav>
+
+    <!-- ✅ Sayfa içeriği -->
+    <div class="text-white mt-32 px-6 max-w-3xl mx-auto  ">
+
+
+      <div class="flex items-center justify-center gap-4 mb-4">
+        <i class="fa-regular fa-message text-sky-500 text-4xl hidden"></i>
+        <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold text-sky-500 mb-10">İletişim</h1>
+      </div>
+
+
+
+
+    
+    
+    <!-- İletişim Linkleri -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-12 max-w-2xl mx-auto flex justify-center">
+      <!-- E-posta -->
+      <a href="mailto:borakaanaras@gmail.com" class="flex items-center gap-4">
+        <div class="w-14 h-14 bg-black rounded-md flex items-center justify-center flex-shrink-0 shadow-[0_0_15px_rgba(255,255,255,0.3)]">
+          <i class="fas fa-envelope text-white text-xl"></i>
+        </div>
+        <span class="text-white text-lg">borakaanaras@gmail.com</span>
+      </a>
+
+      <!-- LinkedIn -->
+      <a href="https://linkedin.com/in/borakaanaras" target="_blank" class="flex items-center gap-4">
+        <div class="w-14 h-14 bg-black rounded-md flex items-center justify-center flex-shrink-0 shadow-[0_0_15px_rgba(255,255,255,0.3)]">
+          <i class="fab fa-linkedin-in text-white text-xl"></i>
+        </div>
+        <span class="text-white text-lg">linkedin.com/in/borakaanaras</span>
+      </a>
+
+      <!-- Konum -->
+      <a href="#" class="flex items-center gap-4">
+        <div class="w-14 h-14 bg-black rounded-md flex items-center justify-center flex-shrink-0 shadow-[0_0_15px_rgba(255,255,255,0.3)]">
+          <i class="fas fa-map-marker-alt text-white text-xl"></i>
+        </div>
+        <span class="text-white text-lg">İzmir, Türkiye</span>
+      </a>
+
+      <!-- GitHub -->
+      <a href="https://github.com/borakaanaras" target="_blank" class="flex items-center gap-4">
+        <div class="w-14 h-14 bg-black rounded-md flex items-center justify-center flex-shrink-0 shadow-[0_0_15px_rgba(255,255,255,0.3)]">
+          <i class="fab fa-github text-white text-xl"></i>
+        </div>
+        <span class="text-white text-lg">github.com/borakaanaras</span>
+      </a>
+    </div>
+    
+    <p class="text-center text-lg text-white mb-10">
+      Benimle iletişime geçmek için aşağıdaki formu doldurabilirsiniz.
+    </p>
+      
+     
+      <!-- ✅ Form -->
+      <form
+        action="https://formspree.io/f/mdkpwrjw"
+        method="POST"
+        class="space-y-6 pb-10">
+        
+        <!-- Ad ve E-posta  -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <label class="flex flex-col">
+            <span class="text-white mb-2">Adınız</span>
+            <input
+              type="text"
+              placeholder="Burhan Altıntop"
+              name="Ad"
+              required
+              class="bg-gray-800 text-white rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-sky-500 border-0">
+          </label>
+
+          <label class="flex flex-col">
+            <span class="text-white mb-2">E-posta Adresiniz</span>
+            <input
+              type="email"
+              name="e-mail"
+              placeholder="yakisikli_serdar@ornek.com"
+              required
+              class="bg-gray-800 text-white rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-sky-500 border-0">
+          </label>
+        </div>
+
+        <!-- Konu -->
+        <label class="flex flex-col">
+          <span class="text-white mb-2">Konu</span>
+          <input
+            type="text"
+            placeholder="örn. evlilik teklifi"
+            name="Konu"
+            required
+            class="bg-gray-800 text-white rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-sky-500 border-0">
+        </label>
+
+        <!-- Mesaj -->
+        <label class="flex flex-col">
+          <span class="text-white mb-2">Mesajınız</span>
+          <textarea
+            name="message"
+            required
+            rows="6"
+            placeholder="Mesajınızı buraya yazın..."
+            class="bg-gray-800 text-white rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-sky-500 border-0 resize-none"></textarea>
+        </label>
+
+        <!-- Gönder Butonu -->
+        <div class="flex justify-center">
+          <button
+            type="submit"
+            class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg flex items-center gap-2 transition-colors shadow-lg">
+            Mesaj Gönder
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" />
+            </svg>
+          </button>
+        </div>
+      </form>
+    </div>
+
+    <!-- ✅ Footer -->
+    <footer class="flex flex-row flex-wrap items-center justify-center w-full py-6 text-center border-t gap-y-6 gap-x-12 border-slate-500 md:justify-between">
+      <p class="block text-slate-800 font-semibold text-sm">
+          Bora Kaan Aras
+      </p>
+      <ul class="flex flex-wrap items-center gap-y-2 gap-x-8">
+        <li>
+          <a href="../aboutme.html" class="text-slate-700 hover:text-slate-500 focus:text-slate-500 text-sm">
+            Hakkımda
+          </a>
+        </li>
+        <li>
+          <a href="../projects.html" class="text-slate-700 hover:text-slate-500 focus:text-slate-500 text-sm">
+            Projeler
+          </a>
+        </li>
+        <li>
+          <a href="../raw.html" class="text-slate-700 hover:text-slate-500 focus:text-slate-500 text-sm">
+            Blog
+          </a>
+        </li>
+        <li>
+          <a href="../contact.html" class="text-slate-700 hover:text-slate-500 focus:text-slate-500 text-sm">
+            İletişim
+          </a>
+        </li>
+      </ul>
+    </footer> 
+
+    <!-- Hamburger Menü JavaScript -->
+    <script>
+      // Hamburger menü toggle
+      document.addEventListener('DOMContentLoaded', function() {
+        const hamburgerBtn = document.getElementById('hamburger-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navContainer = hamburgerBtn ? hamburgerBtn.closest('.container') : null;
+        
+        if (hamburgerBtn && mobileMenu && navContainer) {
+          // Nav container'ı relative yap
+          navContainer.classList.add('relative');
+          
+          hamburgerBtn.addEventListener('click', function() {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            
+            if (isHidden) {
+              // Menüyü göster
+              mobileMenu.classList.remove('hidden');
+              mobileMenu.classList.add('absolute', 'top-full', 'left-0', 'right-0', 'bg-black', 'border-b', 'border-sky-500', 'p-4', 'z-40', 'w-full');
+              mobileMenu.classList.remove('lg:block');
+            } else {
+              // Menüyü gizle
+              mobileMenu.classList.add('hidden');
+              mobileMenu.classList.remove('absolute', 'top-full', 'left-0', 'right-0', 'bg-black', 'border-b', 'border-sky-500', 'p-4', 'z-40', 'w-full');
+              mobileMenu.classList.add('lg:block');
+            }
+          });
+        }
+      });
+    </script>
+
+  </body>
+</html>
